@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>勇者斗恶龙 · 星之继承者</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="screen" width="1280" height="720"></canvas>
+
+  <div id="ui">
+    <div id="title-ui">
+      <div class="title-skyline"></div>
+      <div class="title-logo">
+        <div class="logo-en">DRAGON QUEST</div>
+        <h1>勇者斗恶龙</h1>
+        <div class="logo-cn">星 之 继 承 者</div>
+      </div>
+      <div class="title-menu">
+        <button data-act="new"><span class="cursor">◆</span><span class="label">新的冒险</span></button>
+        <button data-act="continue"><span class="cursor">◆</span><span class="label">继续冒险</span></button>
+        <button data-act="music"><span class="cursor">◆</span><span class="label">音乐：关</span></button>
+        <button data-act="sound"><span class="cursor">◆</span><span class="label">音效：开</span></button>
+      </div>
+      <div class="title-foot">↑↓ 选择　Enter 确定　·　一个关于星之碎片与龙王的故事</div>
+    </div>
+
+    <div id="location" class="location"></div>
+    <div id="toast" class="toast"></div>
+
+    <div id="dialog" class="dq-window dialog hidden">
+      <div class="dlg-name"></div>
+      <div class="dlg-text"></div>
+      <div class="dlg-more">▼</div>
+    </div>
+
+    <div id="choice" class="dq-window choice hidden"></div>
+
+    <div id="battle-hud" class="hidden">
+      <div id="battle-msg" class="dq-window battle-msg"></div>
+      <div id="battle-cmd" class="dq-window battle-cmd"></div>
+      <div id="battle-status" class="dq-window battle-status"></div>
+    </div>
+
+    <div id="menu" class="dq-window menu hidden"></div>
+    <div id="shop" class="dq-window shop hidden"></div>
+
+    <div id="ending" class="hidden">
+      <div class="ending-stars"></div>
+      <div class="ending-card">
+        <div class="ending-kicker">— 终 章 —</div>
+        <h2>星 之 继 承 者</h2>
+        <p class="ending-story"></p>
+        <div class="ending-stats"></div>
+        <div class="ending-hint">按 Enter 返回标题</div>
+      </div>
+    </div>
+
+    <div id="hint" class="hint"></div>
+  </div>
+
+  <div id="fade"></div>
+  <div id="flash"></div>
+  <div id="crt"></div>
+  <div id="test-output" hidden></div>
+</div>
+
+<script src="js/util.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/art.js"></script>
+<script src="js/art-chars.js"></script>
+<script src="js/world.js"></script>
+<script src="js/battle.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
